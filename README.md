@@ -37,8 +37,8 @@ A simple browser-based snake game developed using web technologies.
 
 - GitHub: https://github.com/rishi63048-maker
 - Portfolio: https://rishi63048-maker.github.io/my-portfolio/
-- LinkedIn: Add your LinkedIn profile link here
-- Email: Add your Gmail address here
+- LinkedIn: https://www.linkedin.com/in/rishitha-deshini-48384b392
+- Email: rishitha.deshini10@gmail.com
 
 ---
 
